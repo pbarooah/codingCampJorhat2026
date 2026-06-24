@@ -14,7 +14,7 @@ gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
 blurred = cv2.GaussianBlur(gray, (5, 5), 0)
 
 # Detect edges
-edges = cv2.Canny(blurred, threshold1=20, threshold2=100)
+edges = cv2.Canny(blurred, threshold1=20, threshold2=200)
 
 # Invert so lines are black on white background
 sketch = cv2.bitwise_not(edges)
